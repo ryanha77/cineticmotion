@@ -41,3 +41,43 @@ document.addEventListener('DOMContentLoaded',function(){
       .catch(function(){track('form_error',{page:page});alert('Send failed. Please email '+f.dataset.mailto);});
   });}
 });
+
+// Smooth wheel scrolling: the wheel sets a target position and the page eases toward it every frame,
+// instead of jumping one notch at a time. Keyboard, scrollbar, touch and anchor links stay native.
+(function(){
+  if(window.matchMedia&&matchMedia('(prefers-reduced-motion:reduce)').matches)return;
+  var EASE_MS=130;   // larger = floatier, smaller = snappier
+  var cur=0,target=0,last=0,raf=0,lastSet=-1;
+  function maxY(){return Math.max(0,document.documentElement.scrollHeight-window.innerHeight);}
+  // True when the wheel happened over an inner scrollable box (e.g. the contact textarea) that can still scroll that way.
+  function innerScrollable(el,dy){
+    for(;el&&el!==document.body&&el!==document.documentElement;el=el.parentElement){
+      if(el.scrollHeight<=el.clientHeight+1)continue;
+      var o=getComputedStyle(el).overflowY;
+      if(o!=='auto'&&o!=='scroll'&&el.tagName!=='TEXTAREA')continue;
+      if(dy<0?el.scrollTop>0:el.scrollTop+el.clientHeight<el.scrollHeight-1)return true;
+    }
+    return false;
+  }
+  function frame(now){
+    var dt=Math.min(50,now-last);last=now;
+    // Something else moved the page (scrollbar drag, keyboard, anchor link): hand control back.
+    if(lastSet>=0&&Math.abs(window.scrollY-lastSet)>2){raf=0;lastSet=-1;return;}
+    cur+=(target-cur)*(1-Math.exp(-dt/EASE_MS));
+    if(Math.abs(target-cur)<.5)cur=target;
+    window.scrollTo({top:cur,behavior:'instant'});   // 'instant' bypasses html{scroll-behavior:smooth}
+    lastSet=window.scrollY;
+    if(cur===target){raf=0;lastSet=-1;return;}
+    raf=requestAnimationFrame(frame);
+  }
+  window.addEventListener('wheel',function(e){
+    if(e.defaultPrevented||e.ctrlKey||e.metaKey||e.shiftKey)return;          // pinch-zoom / horizontal intent
+    if(Math.abs(e.deltaX)>Math.abs(e.deltaY))return;
+    if(innerScrollable(e.target,e.deltaY))return;
+    var dy=e.deltaY*(e.deltaMode===1?40:e.deltaMode===2?window.innerHeight:1);
+    e.preventDefault();
+    if(!raf){cur=target=window.scrollY;}
+    target=Math.max(0,Math.min(maxY(),target+dy));
+    if(!raf){last=performance.now();lastSet=-1;raf=requestAnimationFrame(frame);}
+  },{passive:false});
+})();
