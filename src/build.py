@@ -6,7 +6,7 @@ import os, html, json
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://www.cineticmotion.com"
-FORM_ENDPOINT = "https://formspree.io/f/YOUR_FORM_ID"   # TODO: replace after creating a Formspree form (until then the form falls back to mailto:)
+FORM_ENDPOINT = "https://formspree.io/f/xqpqrblo"
 GA_ID = "G-N6YCD6YCRB"   # Google Analytics 4 measurement ID (Admin > Data streams > Web). Set to "" to disable.
 IG_MAIN = "https://www.instagram.com/cineticmotion"
 IG_POSTME = "https://www.instagram.com/post___me/"

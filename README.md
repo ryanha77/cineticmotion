@@ -26,9 +26,9 @@ The site does not reference Wix at runtime.
 GitHub Pages is static hosting: it cannot receive a POST, so a form needs an external endpoint.
 - **Now (no setup):** the submit button opens the visitor's mail client (`mailto:info@cineticmotion.com`)
   with the filled-in fields as the message body.
-- **Recommended:** create a free form at https://formspree.io (50 submissions/month free), replace
-  `YOUR_FORM_ID` in `src/build.py` (`FORM_ENDPOINT`) and rebuild. Submissions then arrive by email
-  without leaving the page. Alternatives with the same one-line swap: https://web3forms.com, https://getform.io.
+- The form posts to Formspree (`FORM_ENDPOINT` in `src/build.py`, free plan: 50 submissions/month).
+  Submissions arrive by email without leaving the page; change the recipient in the Formspree dashboard.
+  To switch providers, swap the endpoint and rebuild (https://web3forms.com, https://getform.io use the same POST shape).
 
 ## Analytics
 Google Analytics 4 is wired into every page (`analytics()` in `src/build.py`).
