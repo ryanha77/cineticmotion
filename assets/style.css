@@ -118,8 +118,8 @@ html[lang=ko] .hero-box p{font-family:var(--sans)}
 .lineup-card:hover{transform:scale(1.03);box-shadow:0 18px 40px rgba(0,11,44,.25)}
 .lineup-card::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(0,6,26,0) 40%,rgba(0,6,26,.85) 100%);pointer-events:none}
 .lineup-card .txt{display:flex;flex-direction:column;align-items:center;margin-bottom:24px}
-.lineup-card .name{margin-bottom:16px;line-height:0}
-.lineup-card .wordmark{height:40px;width:auto;filter:brightness(0) invert(1)} /* 기존 로고를 흰색으로 */
+.lineup-card .name{margin-bottom:16px;line-height:0;max-width:100%}
+.lineup-card .wordmark{height:auto;max-height:40px;width:auto;max-width:100%;filter:brightness(0) invert(1)} /* 기존 로고를 흰색으로 */
 .lineup-card p{font-size:18px;line-height:1.65;max-width:460px;word-break:keep-all;text-shadow:0 1px 8px rgba(0,0,0,.4)}
 .lineup-card .btn-outline{white-space:nowrap}
 /* 카드 전체 클릭: 버튼 링크를 카드 전체로 확장 */
@@ -140,16 +140,17 @@ html[lang=ko] .hero-box p{font-family:var(--sans)}
 
 /* ===== CM-1 ===== */
 .cm1-hero{height:65vw;max-height:938px;min-height:420px;background:#000 center/cover no-repeat;display:flex;align-items:center}
-.cm1-hero .wrap{display:flex;align-items:center;gap:30px;width:min(1150px,100% - 2*var(--gutter))}
-.cm1-hero h1 img{width:398px;max-width:40vw;height:auto}
-.cm1-hero .lead{font-size:clamp(18px,1.95vw,28px);line-height:1.67;font-weight:400;max-width:720px;word-break:keep-all}
+.cm1-hero .wrap{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:30px;width:min(1150px,100% - 2*var(--gutter))}
+.cm1-hero h1{line-height:0}
+.cm1-hero h1 img{width:560px;max-width:80vw;height:auto}
+.cm1-hero .lead{text-align:center;font-size:clamp(18px,1.95vw,28px);line-height:1.67;font-weight:400;max-width:720px;word-break:keep-all}
 /* 페이지 진입 시 타이틀·설명 아래→위 페이드인 */
 .cm1-hero h1,.cm1-hero .lead{animation:fadeUp 1.2s cubic-bezier(.22,1,.36,1) .3s backwards}
 @keyframes fadeUp{from{opacity:0;transform:translateY(48px)}to{opacity:1;transform:none}}
 @media (prefers-reduced-motion:reduce){.cm1-hero h1,.cm1-hero .lead{animation:none}}
 .cm1-features{background:linear-gradient(180deg,var(--navy) 0%,#000617 60%,#000 100%);padding:88px 0 60px}
 .cm1-features .wrap{width:min(1040px,100% - 2*var(--gutter))}
-.cm1-features .wordmark{width:184px;height:auto;margin-bottom:16px}
+.cm1-features .wordmark{width:280px;max-width:70vw;height:auto;margin-bottom:20px}
 .cm1-features .intro{font-size:16px;line-height:1.75;margin-bottom:96px;word-break:keep-all}
 .icons{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:56px 80px;width:min(1040px,100%);margin:0 auto}
 .icons li{text-align:center;font-size:16px;font-weight:300;line-height:1.38;word-break:keep-all}
@@ -161,6 +162,7 @@ html[lang=ko] .hero-box p{font-family:var(--sans)}
 .cm1-spec table{margin:0 auto 56px;border-collapse:collapse;text-align:left;font-size:18px;font-weight:300;line-height:2.2}
 .cm1-spec th{font-weight:300;padding-right:68px;vertical-align:top;white-space:nowrap}
 .cm1-spec td{vertical-align:top;max-width:230px}
+.cm1-spec td .nw{white-space:nowrap}
 .cm1-strip{height:160px;background:#000}
 
 /* ===== RADIUS ===== */
@@ -249,7 +251,7 @@ body.page-radius{background:#000} /* 레디우스 페이지 배경 블랙 (푸�
 .site-footer .ig:hover .ig-icon{background:var(--pink)}
 
 /* 데스크톱: 큰 히어로 페이지는 히어로가 글라스 바 뒤로 들어감 */
-@media (min-width:901px){.page-index main,.page-cm-1 main{padding-top:0}}
+@media (min-width:901px){.page-index main,.page-radius-sphere main{padding-top:0}}
 
 /* ===== mobile ===== */
 @media (max-width:900px){
@@ -274,7 +276,7 @@ body.page-radius{background:#000} /* 레디우스 페이지 배경 블랙 (푸�
   .lineup-card{height:auto;aspect-ratio:4/5}
   .lineup-card{padding:0 20px 40px}
   .lineup-card .txt{margin-bottom:18px}
-  .lineup-card .wordmark{height:30px}
+  .lineup-card .wordmark{max-height:30px}
   .lineup-card .name{margin-bottom:12px}
   .lineup-card p{font-size:16px}
   .lineup-card .btn-outline{padding:0 14px;line-height:32px;font-size:13px;letter-spacing:.5px}
@@ -282,8 +284,6 @@ body.page-radius{background:#000} /* 레디우스 페이지 배경 블랙 (푸�
   .prod-statement h2{font-size:28px}
   .prod-studio{height:60vw}
   .cm1-hero{height:auto;min-height:0;padding:60px 0}
-  .cm1-hero .wrap{flex-direction:column;align-items:flex-start}
-  .cm1-hero h1 img{max-width:60%}
   .cm1-features{padding:56px 0 40px}
   .cm1-features .intro{margin-bottom:48px}
   .icons{grid-template-columns:repeat(2,1fr);gap:36px 32px}

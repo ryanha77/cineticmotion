@@ -24,31 +24,31 @@ ADDRESS = dict(street="테헤란로77길 11-15, 1001호", locality="강남구", 
 # Per-page <title> / meta description. Korean copy targets: 로봇촬영, 모션컨트롤, 카메라로봇, 로봇카메라, 촬영자동화, AI촬영, 로봇포토.
 SEO = {
  "ko": {
-  "index":   ("씨네틱모션 | 로봇촬영·모션컨트롤 카메라로봇 CM-1",
-              "로봇카메라 CM-1과 모션컨트롤 소프트웨어 RADIUS로 촬영자동화를 실현하는 씨네틱모션. 6축 로봇촬영, 반복 정밀 촬영, AI촬영 워크플로우를 제공합니다."),
-  "products":("제품 | 카메라로봇 CM-1 · 모션컨트롤 RADIUS - 씨네틱모션",
-              "영상 제작을 위한 로봇촬영 시스템. 6축 카메라로봇 CM-1과 타임라인 기반 모션컨트롤 소프트웨어 RADIUS를 소개합니다."),
-  "cm-1":    ("CM-1 로봇카메라 | 6축 카메라로봇 촬영자동화 시스템 - 씨네틱모션",
-              "CM-1은 6축 로봇 팔로 팬·틸트·붐·트랙·더치롤과 FIZ 렌즈 제어를 정밀하게 반복하는 전문가용 로봇카메라입니다. 광고·뮤직비디오·제품촬영·로봇포토 촬영자동화에 최적화. 스펙과 견적문의."),
+  "index":   ("씨네틱모션 | 로봇촬영·모션컨트롤 카메라로봇 RADIUS SPHERE",
+              "로봇카메라 RADIUS SPHERE와 모션컨트롤 소프트웨어 RADIUS로 촬영자동화를 실현하는 씨네틱모션. 6축 로봇촬영, 반복 정밀 촬영, AI촬영 워크플로우를 제공합니다."),
+  "products":("제품 | 카메라로봇 RADIUS SPHERE · 모션컨트롤 RADIUS - 씨네틱모션",
+              "영상 제작을 위한 로봇촬영 시스템. 6축 카메라로봇 RADIUS SPHERE와 타임라인 기반 모션컨트롤 소프트웨어 RADIUS를 소개합니다."),
+  "radius-sphere":    ("RADIUS SPHERE 로봇카메라 | 6축 카메라로봇 촬영자동화 시스템 - 씨네틱모션",
+              "RADIUS SPHERE는 6축 로봇 팔로 팬·틸트·붐·트랙·더치롤과 FIZ 렌즈 제어를 정밀하게 반복하는 전문가용 로봇카메라입니다. 광고·뮤직비디오·제품촬영·로봇포토 촬영자동화에 최적화. 스펙과 견적문의."),
   "radius":  ("RADIUS 모션컨트롤 소프트웨어 | 로봇촬영 타임라인 제어 - 씨네틱모션",
               "키프레임·타임라인 방식으로 카메라로봇을 제어하는 모션컨트롤 소프트웨어 RADIUS. 로봇 시뮬레이터, 라이브 모니터링, 프로젝트 관리로 AI촬영 시대의 촬영자동화를 지원합니다."),
   "contact": ("문의 | 로봇촬영·카메라로봇 견적 및 데모 - 씨네틱모션",
-              "로봇촬영 시스템 CM-1, 모션컨트롤 RADIUS 도입, 렌탈, 데모, 견적 문의. 서울 강남 씨네틱모션."),
+              "로봇촬영 시스템 RADIUS SPHERE, 모션컨트롤 RADIUS 도입, 렌탈, 데모, 견적 문의. 서울 강남 씨네틱모션."),
   "contact-post-me": ("POST-ME 문의 | 로봇포토 자동촬영 - 씨네틱모션",
               "로봇포토 서비스 POST-ME 관련 문의. 카메라로봇 기반 자동 촬영 솔루션에 대해 문의하세요."),
   "privacy": ("개인정보처리방침 - 씨네틱모션", "주식회사 씨네틱모션 개인정보처리방침."),
  },
  "en": {
   "index":   ("Cinetic Motion | Robotic Camera & Motion Control for Filmmaking",
-              "Cinetic Motion builds the CM-1 robotic camera system and RADIUS motion control software: 6-axis repeatable camera moves for film, commercials and automated photography."),
-  "products":("Products | CM-1 Camera Robot & RADIUS Motion Control - Cinetic Motion",
-              "Robotic filming system for video professionals: the 6-axis CM-1 camera robot and the timeline-based RADIUS motion control software."),
-  "cm-1":    ("CM-1 Robotic Camera System | 6-Axis Camera Robot - Cinetic Motion",
-              "CM-1 is a professional 6-axis robotic camera that repeats pan, tilt, boom, track, Dutch roll and FIZ lens moves with pixel accuracy. Specs and quote."),
+              "Cinetic Motion builds the RADIUS SPHERE robotic camera system and RADIUS motion control software: 6-axis repeatable camera moves for film, commercials and automated photography."),
+  "products":("Products | RADIUS SPHERE Camera Robot & RADIUS Motion Control - Cinetic Motion",
+              "Robotic filming system for video professionals: the 6-axis RADIUS SPHERE camera robot and the timeline-based RADIUS motion control software."),
+  "radius-sphere":    ("RADIUS SPHERE Robotic Camera System | 6-Axis Camera Robot - Cinetic Motion",
+              "RADIUS SPHERE is a professional 6-axis robotic camera that repeats pan, tilt, boom, track, Dutch roll and FIZ lens moves with pixel accuracy. Specs and quote."),
   "radius":  ("RADIUS Motion Control Software | Timeline Robot Control - Cinetic Motion",
               "RADIUS controls the camera robot with keyframes and timelines familiar to editors. Robot simulator, live monitoring and project management."),
   "contact": ("Contact | Robotic Camera Quote & Demo - Cinetic Motion",
-              "Ask about the CM-1 robotic camera system, RADIUS motion control, rental, demo and pricing. Seoul, Korea."),
+              "Ask about the RADIUS SPHERE robotic camera system, RADIUS motion control, rental, demo and pricing. Seoul, Korea."),
   "contact-post-me": ("POST-ME Contact | Automated Robot Photography - Cinetic Motion",
               "Contact us about POST-ME, the robot-camera based automated photo service."),
   "privacy": ("Privacy Policy - Cinetic Motion", "Cinetic Motion Co., Ltd. privacy policy."),
@@ -68,10 +68,10 @@ T = {
      cm1="영상 전문가를 위해 고도화된 로봇 제어 기능을 최적화하여 다양하고 창의적인 촬영으로 작업 영역을 넓혀줍니다.",
      radius="단 몇 번의 터치로 하드웨어와 소프트웨어를\n가장 직관적으로 연결합니다.",
      more="자세히 보기 →", h2="영상 크리에이터의 상상을 실현하는 로봇 카메라 시스템",
-     p="단 몇 번의 직관적인 조작만으로 6축 모션(팬·틸트·붐·트랙·더치롤)과 렌즈 제어(FIZ)를 정밀하게 연동하여 완벽한 미장센을 완성합니다. 손끝에서 펼쳐지는 섬세한 컨트롤과 무한한 앵글의 자유도로 로봇 카메라 시스템 CM-1은 촬영의 새로운 기준을 제시합니다."),
-   cm1=dict(title="CM-1",
+     p="단 몇 번의 직관적인 조작만으로 6축 모션(팬·틸트·붐·트랙·더치롤)과 렌즈 제어(FIZ)를 정밀하게 연동하여 완벽한 미장센을 완성합니다. 손끝에서 펼쳐지는 섬세한 컨트롤과 무한한 앵글의 자유도로 로봇 카메라 시스템 RADIUS SPHERE는 촬영의 새로운 기준을 제시합니다."),
+   cm1=dict(title="RADIUS SPHERE",
      lead="영상 전문가를 위해 고도화된 로봇 제어 기능을 최적화하여 다양하고 창의적인 촬영으로 작업 영역을 넓혀줍니다.",
-     p="시네틱모션(Cinetic Motion)의 CM-1은 정밀한 촬영, 뛰어난 사용 편의성, 그리고 다재다능함을 겸비한 최첨단 전문가용 로봇 카메라 시스템입니다.\n고도화된 로봇 기술을 영상 제작에 접목하여 오차 없는 초정밀 촬영과 반복 촬영 작업을 안정적으로 수행합니다.",
+     p="씨네틱모션의 RADIUS SPHERE는 정밀한 촬영, 뛰어난 사용 편의성, 그리고 다재다능함을 겸비한 최첨단 전문가용 로봇 카메라 시스템입니다.\n고도화된 로봇 기술을 영상 제작에 접목하여 오차 없는 초정밀 촬영과 반복 촬영 작업을 안정적으로 수행합니다.",
      features=["상용 영상 제작 툴과 유사한 직관적인 타임라인 컨트롤","완벽한 초점, 정밀한 조리개 및 줌 제어","6축 로봇이 선사하는 광범위한 카메라 워크","조이스틱으로 조정하는 로봇 카메라 앵글","제공된 거리로 원터치 회전 운동","6축 토크센서 적용으로 높은 안정성","리프트로 확장된 높이와 활동 범위","버튼 하나로 직접 조절하는 카메라 앵글","자동 수평, 수직 제어로 완벽해지는 화면 구도","다중 모션 구현에 최적화된 직관적인 프로젝트 관리 UI","정밀한 반복 촬영으로 정교한 합성 구현","라이브 모니터링으로 정확한 프레이밍 구현"],
      quote="견적문의", spec_title="SPECIFICATION"),
    radius=dict(title="RADIUS",
@@ -87,7 +87,7 @@ T = {
    contact=dict(title="문의", h1="문의하기", ig="@cineticmotion",
      f=dict(name="성함",company="회사명",address="주소",email="이메일",phone="전화",subject="주제",choose="Choose an option",msg="내용",submit="제출",
             thanks="문의 감사드립니다. 곧 답변 드리겠습니다."),
-     subjects=["CM-1","RADIUS","POST-ME","기타"]),
+     subjects=["RADIUS SPHERE","RADIUS","POST-ME","기타"]),
    postme=dict(title="CONTACT POST-ME", explore="Explore Products →", h1="Contact Us", ig="@cineticmotion", tag="@POST-ME"),
    privacy=dict(title="개인정보처리방침"),
  ),
@@ -100,13 +100,13 @@ T = {
    home=dict(title="Home", h1="The Next Generation of Filmmaking",
              sub="Redefining complex camera movements with precision control, engineered to push the limits of motion.", cta="Learn More →"),
    products=dict(title="PRODUCTS",
-     cm1="CM-1 optimizes high-level robot control for film/video professionals, extending the scope of work to diverse and creative shooting.",
+     cm1="RADIUS SPHERE optimizes high-level robot control for film/video professionals, extending the scope of work to diverse and creative shooting.",
      radius="The powerful RADIUS-based timeline controls go hand in hand with video professionals' intuition.",
      more="Learn More →", h2="A Robot Camera System\nEmpowering Creative Visions",
-     p="With a few clicks, the camera angle, FIZ (Focus/Iris/Zoom), pan, tilt, boom, track, and Dutch roll are accurately implemented to create the best shot. Above all, the intelligent robot camera CM-1 that provides delicate control and free angles presents a new standard for filming."),
-   cm1=dict(title="CM-1",
-     lead="CM-1 optimizes high-level robot control for film/video professionals, extending the scope of work to diverse and creative shooting.",
-     p="Cinetic Motion's CM-1 is a state-of-the-art professional robot camera system that provides accurate shooting, easy usability and versatility. By incorporating advanced robot technology into filmmaking, repetitive and ultra-precise imaging is performed reliably.",
+     p="With a few clicks, the camera angle, FIZ (Focus/Iris/Zoom), pan, tilt, boom, track, and Dutch roll are accurately implemented to create the best shot. Above all, the intelligent robot camera RADIUS SPHERE that provides delicate control and free angles presents a new standard for filming."),
+   cm1=dict(title="RADIUS SPHERE",
+     lead="RADIUS SPHERE optimizes high-level robot control for film/video professionals, extending the scope of work to diverse and creative shooting.",
+     p="Cinetic Motion's RADIUS SPHERE is a state-of-the-art professional robot camera system that provides accurate shooting, easy usability and versatility. By incorporating advanced robot technology into filmmaking, repetitive and ultra-precise imaging is performed reliably.",
      features=["Intuitive timeline control familiar with existing video tools","Perfect focus/Iris/Zoom control","6-axis robot control providing freedom of movements","Controller makes camera angle adjustment faster and easier","One-touch rotation movement with a provided distance","Maximum safety with torque sensors applied to all motors","Extended height and range of activity with additional lift","Adjust the angle you want with your hands","Precise automatic horizontal/vertical adjustment for any distortions","Intuitive project management for multiple motion implementations","Pixel accurate repetitive motion for seamless compositing","Live monitoring integrated into the interface for accurate framing"],
      quote="Ask for Quote", spec_title="SPECIFICATION"),
    radius=dict(title="RADIUS",
@@ -122,13 +122,13 @@ T = {
    contact=dict(title="CONTACT", h1="Contact Us", ig="@cineticmotion",
      f=dict(name="Name",company="Company Name",address="Address",email="Email",phone="Phone",subject="Subject",choose="Choose an option",msg="Message",submit="Submit",
             thanks="Thanks for submitting! We will get back to you shortly."),
-     subjects=["CM-1","RADIUS","POST-ME","Other"]),
+     subjects=["RADIUS SPHERE","RADIUS","POST-ME","Other"]),
    postme=dict(title="CONTACT POST-ME", explore="Explore Products →", h1="Contact Us", ig="@cineticmotion", tag="@POST-ME"),
    privacy=dict(title="Privacy"),
  ),
 }
 
-SPEC = [("Spherical Reach","2,200 mm in diameter"),("Vertical Reach","2,700 mm in height (lift stroke 700mm)"),
+SPEC = [("Spherical Reach","2,200 mm in diameter"),("Vertical Reach","2,700 mm in height\n(lift stroke 700mm)"),
         ("Load Capability","10 Kg"),("Robot Speed","1,000 mm/s"),("Total Weight","90 kg"),("Robot","32 kg"),
         ("Controller","9 kg"),("Lift","20 kg"),("Base","20 kg"),("Power","700W (nominal) AC 220v")]
 
@@ -144,11 +144,11 @@ def structured_data(L, slug, url, title, desc):
     web = {"@type":"WebSite","@id":SITE+"/#website","url":SITE+"/","name":"Cinetic Motion","inLanguage":"ko-KR" if ko else "en-US","publisher":{"@id":SITE+"/#organization"}}
     page = {"@type":"WebPage","@id":url,"url":url,"name":title,"description":desc,"inLanguage":"ko-KR" if ko else "en-US","isPartOf":{"@id":SITE+"/#website"}}
     graph=[org,web,page]
-    if slug=="cm-1":
-        graph.append({"@type":"Product","name":"CM-1","url":url,"image":SITE+"/assets/img/cm1-product.png",
+    if slug=="radius-sphere":
+        graph.append({"@type":"Product","name":"RADIUS SPHERE","url":url,"image":SITE+"/assets/img/cm1-product.png",
             "description":L["cm1"]["p"].replace(chr(10)," "),"brand":{"@type":"Brand","name":"Cinetic Motion"},"manufacturer":{"@id":SITE+"/#organization"},
             "category":"로봇카메라 / 카메라로봇" if ko else "Robotic camera system",
-            "additionalProperty":[{"@type":"PropertyValue","name":k,"value":v} for k,v in SPEC]})
+            "additionalProperty":[{"@type":"PropertyValue","name":k,"value":v.replace(chr(10)," ")} for k,v in SPEC]})
     if slug=="radius":
         graph.append({"@type":"SoftwareApplication","name":"RADIUS","url":url,"image":SITE+"/assets/img/radius-screen.png",
             "applicationCategory":"MultimediaApplication","operatingSystem":"Windows","description":L["radius"]["p"],
@@ -183,8 +183,8 @@ def layout(L, slug, title, body, cur):
         if sl.startswith("http"):
             items.append(f'<li><a href="{sl}" target="_blank" rel="noopener">{E(n)}</a></li>')
         elif sl=="products":
-            act = " class=active" if cur in ("products","cm-1","radius") else ""
-            items.append(f'<li class="has-sub"><a href="products.html"{act}>{E(n)}</a><ul class="sub"><li><a href="cm-1.html">CM-1</a></li><li><a href="radius.html">RADIUS</a></li></ul></li>')
+            act = " class=active" if cur in ("products","radius-sphere","radius") else ""
+            items.append(f'<li class="has-sub"><a href="products.html"{act}>{E(n)}</a><ul class="sub"><li><a href="radius-sphere.html">RADIUS SPHERE</a></li><li><a href="radius.html">RADIUS</a></li></ul></li>')
         else:
             items.append(f'<li><a href="{sl}.html"{" class=active" if sl==cur else ""}>{E(n)}</a></li>')
     nav="".join(items)
@@ -195,8 +195,8 @@ def layout(L, slug, title, body, cur):
     ko_url = SITE + "/" + ("" if slug=="index" else slug)
     en_url = SITE + "/en/" + ("" if slug=="index" else slug)
     seo_title, seo_desc = SEO[L["lang"]][slug]
-    keywords = ("로봇촬영, 모션컨트롤, 카메라로봇, 로봇카메라, 촬영자동화, AI촬영, 로봇포토, 씨네틱모션, CM-1, RADIUS"
-                if ko else "robotic camera, motion control, camera robot, robot cinematography, automated filming, Cinetic Motion, CM-1, RADIUS")
+    keywords = ("로봇촬영, 모션컨트롤, 카메라로봇, 로봇카메라, 촬영자동화, AI촬영, 로봇포토, 씨네틱모션, RADIUS SPHERE, RADIUS"
+                if ko else "robotic camera, motion control, camera robot, robot cinematography, automated filming, Cinetic Motion, RADIUS SPHERE, RADIUS")
     verification = ""
     if NAVER_SITE_VERIFICATION: verification += f'<meta name="naver-site-verification" content="{NAVER_SITE_VERIFICATION}">\n'
     if GOOGLE_SITE_VERIFICATION: verification += f'<meta name="google-site-verification" content="{GOOGLE_SITE_VERIFICATION}">\n'
@@ -294,7 +294,7 @@ LINEUP_IMG = {
 
 def products(L):
     P=L["prefix"]; c=L["products"]
-    def card(key, href, name, w, h):
+    def card(key, href, name, w, h, logo=None):
         imgs=LINEUP_IMG[key]
         pics="".join(f"""
       <picture class="bg">
@@ -305,7 +305,7 @@ def products(L):
         return f"""
     <article class="lineup-card{rot}">{pics}
       <div class="txt">
-        <h2 class="name"><img class="wordmark" src="{P}assets/img/{key}-wordmark.png" alt="{name}" width="{w}" height="{h}"></h2>
+        <h2 class="name"><img class="wordmark" src="{P}assets/img/{logo or key+'-wordmark.png'}" alt="{name}" width="{w}" height="{h}"></h2>
         <p>{E(c[key]).replace(chr(10),'<br>')}</p>
       </div>
       <a class="btn-outline small" href="{href}">{E(c['more'])}</a>
@@ -313,7 +313,7 @@ def products(L):
     return f"""
 <h1 class="visually-hidden">{E(SEO[L["lang"]]["products"][0])}</h1>
 <section class="prod-lineup">
-  <div class="lineup">{card("cm1","cm-1.html","CM-1",229,71)}{card("radius","radius.html","RADIUS",480,98)}
+  <div class="lineup">{card("cm1","radius-sphere.html","RADIUS SPHERE",415,40,"radius-sphere-wordmark.png")}{card("radius","radius.html","RADIUS",480,98)}
   </div>
 </section>
 <section class="prod-statement">
@@ -329,18 +329,18 @@ def cm1(L):
     P=L["prefix"]; c=L["cm1"]; ko=L["lang"]=="ko"
     icon_order=[1,2,3,4,9,10,11,12,5,6,7,8]   # Wix lists captions column-wise; the icon sheet is row-wise
     feats="".join(f'<li class="reveal"><img src="{P}assets/img/cm1-icon-{icon_order[i]:02d}.png" alt="" loading="lazy"><span>{E(t)}</span></li>' for i,t in enumerate(c["features"]))
-    spec="".join(f'<tr><th>{E(k)}</th><td>{E(v)}</td></tr>' for k,v in SPEC)
+    spec="".join(f'<tr><th>{E(k)}</th><td>{'<br>'.join(f'<span class="nw">{E(x)}</span>' for x in v.split(chr(10))) if chr(10) in v else E(v)}</td></tr>' for k,v in SPEC)  # "\n" in a value = forced line break, each line kept unbroken
     return f"""
 <section class="cm1-hero" style="background-image:url('{P}assets/img/cm1-hero.jpg')">
   <div class="wrap">
-    <h1><img src="{P}assets/img/cm1-title.png" alt="{'CM-1 로봇카메라' if ko else 'CM-1 robotic camera system'}" width="398" height="124"></h1>
+    <h1><img src="{P}assets/img/radius-sphere-title.png" alt="{'RADIUS SPHERE 로봇카메라' if ko else 'RADIUS SPHERE robotic camera system'}" width="560" height="54"></h1>
     <p class="lead">{E(c['lead'])}</p>
   </div>
 </section>
 <section class="cm1-features">
   <div class="wrap">
     <div class="head reveal">
-      <img class="wordmark" src="{P}assets/img/cm1-title.png" alt="CM-1" width="184" height="57">
+      <img class="wordmark" src="{P}assets/img/radius-sphere-title.png" alt="RADIUS SPHERE" width="280" height="27">
       <p class="intro">{E(c['p']).replace(chr(10),'<br>')}</p>
     </div>
     <ul class="icons">{feats}</ul>
@@ -475,8 +475,11 @@ def postme(L):
 </section>
 """
 
-PAGES = [("index","home",home),("products","products",products),("cm-1","cm1",cm1),("radius","radius",radius),
+PAGES = [("index","home",home),("products","products",products),("radius-sphere","cm1",cm1),("radius","radius",radius),
          ("contact","contact",contact),("contact-post-me","postme",postme),("privacy","privacy",privacy)]
+
+# Renamed pages: old slug -> new slug.
+REDIRECTS = {"cm-1": "radius-sphere"}
 
 def main():
     for lang,L in T.items():
@@ -487,6 +490,18 @@ def main():
             with open(os.path.join(outdir, slug+".html"),"w",encoding="utf-8") as fh:
                 fh.write(layout(L, slug, title, fn(L), slug))
             print("wrote", os.path.relpath(os.path.join(outdir, slug+".html"), ROOT))
+    # old URLs -> new URLs (GitHub Pages has no server redirects, so emit meta-refresh stubs)
+    for lang in T:
+        for old,new in REDIRECTS.items():
+            base = SITE+("/en/" if lang=="en" else "/")
+            rel = os.path.join("" if lang=="ko" else "en", old+".html")
+            with open(os.path.join(ROOT, rel),"w",encoding="utf-8") as fh:
+                fh.write(f'<!doctype html>\n<html lang="{lang}"><head><meta charset="utf-8"><title>Redirecting…</title>'
+                         f'<link rel="canonical" href="{base}{new}"><meta name="robots" content="noindex">'
+                         f'<meta http-equiv="refresh" content="0; url={new}.html">'
+                         f'<script>location.replace("{new}.html"+location.search+location.hash)</script></head>'
+                         f'<body><a href="{new}.html">{new}</a></body></html>\n')
+            print("wrote", rel, "(redirect)")
     # sitemap with hreflang alternates
     def alt(slug):
         ko=f"{SITE}/"+("" if slug=="index" else slug); en=f"{SITE}/en/"+("" if slug=="index" else slug)
@@ -497,7 +512,7 @@ def main():
     for lang in ("ko","en"):
         for slug,_,_ in PAGES:
             loc=f"{SITE}/"+("en/" if lang=="en" else "")+("" if slug=="index" else slug)
-            pri="1.0" if slug=="index" else ("0.9" if slug in ("cm-1","radius","products") else "0.6")
+            pri="1.0" if slug=="index" else ("0.9" if slug in ("radius-sphere","radius","products") else "0.6")
             entries+=f"  <url>\n    <loc>{loc}</loc>\n{alt(slug)}    <changefreq>monthly</changefreq>\n    <priority>{pri}</priority>\n  </url>\n"
     with open(os.path.join(ROOT,"sitemap.xml"),"w") as fh:
         fh.write('<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n'+entries+"</urlset>\n")
