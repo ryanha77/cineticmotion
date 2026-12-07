@@ -86,7 +86,10 @@ T = {
                ("라이브 모니터링","정확한 동작을 위한 라이브 모니터링은 효율적인 작업환경을 제공합니다.")]),
    contact=dict(title="문의", h1="문의하기", ig="@cineticmotion",
      f=dict(name="성함",company="회사명",address="주소",email="이메일",phone="전화",subject="주제",choose="Choose an option",msg="내용",submit="제출",
-            thanks="문의 감사드립니다. 곧 답변 드리겠습니다."),
+            thanks="문의가 접수되었습니다",
+            thanks_p="문의해 주셔서 감사합니다. 담당자가 확인 후 입력하신 이메일로 곧 답변 드리겠습니다.",
+            again="새 문의 작성", home="홈으로", sending="전송 중…",
+            error="전송에 실패했습니다. 잠시 후 다시 시도하시거나 아래 이메일로 보내 주세요."),
      subjects=["CM-1","RADIUS","POST-ME","기타"]),
    postme=dict(title="CONTACT POST-ME", explore="Explore Products →", h1="Contact Us", ig="@cineticmotion", tag="@POST-ME"),
    privacy=dict(title="개인정보처리방침"),
@@ -121,7 +124,10 @@ T = {
                ("LIVE MONITORING","Live monitoring for accurate behavior provides an efficient working environment.")]),
    contact=dict(title="CONTACT", h1="Contact Us", ig="@cineticmotion",
      f=dict(name="Name",company="Company Name",address="Address",email="Email",phone="Phone",subject="Subject",choose="Choose an option",msg="Message",submit="Submit",
-            thanks="Thanks for submitting! We will get back to you shortly."),
+            thanks="Your inquiry has been sent",
+            thanks_p="Thank you for contacting us. We will review your message and get back to you at the email address you provided.",
+            again="Send another inquiry", home="Back to home", sending="Sending…",
+            error="Sending failed. Please try again in a moment or email us directly."),
      subjects=["CM-1","RADIUS","POST-ME","Other"]),
    postme=dict(title="CONTACT POST-ME", explore="Explore Products →", h1="Contact Us", ig="@cineticmotion", tag="@POST-ME"),
    privacy=dict(title="Privacy"),
@@ -432,7 +438,7 @@ def form(L, ig_handle, with_subject=True):
     subject = (field(f['subject'], f'<select name="subject" required><option value="" disabled selected>__PH__</option>{opts}</select>', half=True, req=True)
                if with_subject else field(f['subject'], '<input name="subject" placeholder="__PH__">'))
     return f"""
-<form class="contact-form" action="{FORM_ENDPOINT}" method="POST" data-thanks="{E(f['thanks'])}" data-mailto="{EMAIL}">
+<form class="contact-form" action="{FORM_ENDPOINT}" method="POST" data-mailto="{EMAIL}">
   <input type="hidden" name="_subject" value="[cineticmotion.com] Contact">
   <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
   {field(f['name'], '<input name="name" required placeholder="__PH__" autocomplete="name">', half=True, req=True)}
@@ -442,9 +448,18 @@ def form(L, ig_handle, with_subject=True):
   {field(f['phone'], '<input type="tel" name="phone" placeholder="__PH__" autocomplete="tel">', half=True)}
   {subject}
   {field(f['msg'], '<textarea name="message" rows="8" placeholder="__PH__"></textarea>')}
-  <button type="submit" class="btn-outline">{E(f['submit'])}</button>
-  <p class="thanks" hidden>{E(f['thanks'])}</p>
-</form>"""
+  <button type="submit" class="btn-outline" data-label="{E(f['submit'])}" data-sending="{E(f['sending'])}">{E(f['submit'])}</button>
+  <p class="form-error" hidden role="alert">{E(f['error'])} <a href="mailto:{EMAIL}">{EMAIL}</a></p>
+</form>
+<div class="form-done" hidden role="status" aria-live="polite" tabindex="-1">
+  <svg class="check" viewBox="0 0 64 64" aria-hidden="true"><circle cx="32" cy="32" r="30" fill="none" stroke="currentColor" stroke-width="2"/><path d="M19 33l9 9 17-19" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+  <h2>{E(f['thanks'])}</h2>
+  <p>{E(f['thanks_p'])}</p>
+  <div class="actions">
+    <button type="button" class="btn-outline again">{E(f['again'])}</button>
+    <a class="btn-link" href="{L['prefix']}index.html">{E(f['home'])}</a>
+  </div>
+</div>"""
 
 def contact(L):
     P=L["prefix"]; c=L["contact"]

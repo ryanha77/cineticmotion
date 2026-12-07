@@ -195,7 +195,8 @@ body.page-radius{background:#000} /* 레디우스 페이지 배경 블랙 (푸�
 .contact{display:grid;grid-template-columns:minmax(0,1fr);gap:56px;justify-items:center;width:min(720px,100% - 2*var(--gutter));margin:0 auto;padding:110px 0 90px}
 /* 입력 영역은 흰 배경 섹션으로 분리 */
 .contact-body{background:#fff;color:var(--navy);padding:90px 0 190px}
-.contact-body .contact-form{width:min(720px,100% - 2*var(--gutter));margin:0 auto}
+.contact-body .contact-form,.contact-body .form-done{width:min(720px,100% - 2*var(--gutter));margin:0 auto}
+.contact-form[hidden],.form-done[hidden]{display:none}
 .contact>*{width:100%;min-width:0}
 .contact-info{text-align:center}
 .contact-info h1{font-family:var(--futura);font-weight:400;font-size:40px;margin-bottom:10px}
@@ -220,7 +221,18 @@ body.page-radius{background:#000} /* 레디우스 페이지 배경 블랙 (푸�
 /* 제출 버튼 = 메인 기본 버튼(.btn-outline)과 동일, 가운데 배치 */
 .contact-form button{grid-column:span 2;justify-self:center;background:#fff;font-family:inherit;cursor:pointer;transition:background-color .2s,color .2s}
 .btn-outline{transition:background-color .2s,color .2s}
-.contact-form .thanks{grid-column:span 2}
+.contact-form .form-error{grid-column:span 2;text-align:center;color:#c8102e;font-size:14px}
+.contact-form .form-error a{text-decoration:underline}
+.contact-form button[disabled]{opacity:.6;cursor:wait}
+/* 제출 완료 화면: 폼을 숨기고 그 자리에 표시 */
+.form-done{text-align:center;padding:48px 24px;border:1px solid rgba(0,11,44,.15);border-radius:5px;background:#fff}
+.form-done .check{width:64px;height:64px;color:var(--pink);margin:0 auto 20px;display:block}
+.form-done h2{font-size:24px;margin-bottom:12px;word-break:keep-all}
+.form-done p{font-size:15px;line-height:1.7;margin-bottom:28px;word-break:keep-all}
+.form-done .actions{display:flex;gap:16px 28px;justify-content:center;align-items:center;flex-wrap:wrap}
+.form-done .again{background:#fff;font-family:inherit;cursor:pointer}
+.form-done .btn-link{color:var(--navy);text-decoration:underline;font-size:15px}
+.form-done:focus{outline:none}
 .postme-top{text-align:center;padding:60px 0 0}
 
 /* ===== PRIVACY ===== */
@@ -306,7 +318,7 @@ body.page-radius{background:#000} /* 레디우스 페이지 배경 블랙 (푸�
   .contact-body{padding:48px 0 80px}
   .contact-info h1{font-size:32px}
   .contact-form{grid-template-columns:minmax(0,1fr);gap:32px} /* 세로 간격 16→32 */
-  .contact-form>*,.contact-form label,.contact-form label.half,.contact-form button,.contact-form .thanks{grid-column:1/-1}
+  .contact-form>*,.contact-form label,.contact-form label.half,.contact-form button,.contact-form .form-error{grid-column:1/-1}
   .contact-form input,.contact-form select,.contact-form textarea{font-size:16px} /* 16px 미만이면 iOS가 입력 시 자동 확대 */
   .site-footer{font-size:12px}
   .site-footer .in{padding:48px 20px}

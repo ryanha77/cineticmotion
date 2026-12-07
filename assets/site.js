@@ -36,10 +36,21 @@ document.addEventListener('DOMContentLoaded',function(){
       location.href='mailto:'+f.dataset.mailto+'?subject='+subj+'&body='+encodeURIComponent(lines.join('\n'));
       return;
     }
+    var btn=f.querySelector('button[type=submit]'),err=f.querySelector('.form-error'),done=f.parentNode.querySelector('.form-done');
+    err.hidden=true;btn.disabled=true;btn.textContent=btn.dataset.sending;
     fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}})
-      .then(function(r){if(!r.ok)throw 0;f.reset();f.querySelector('.thanks').hidden=false;track('form_submit',{method:'formspree',page:page});})
-      .catch(function(){track('form_error',{page:page});alert('Send failed. Please email '+f.dataset.mailto);});
-  });}
+      .then(function(r){if(!r.ok)throw 0;
+        f.reset();f.hidden=true;done.hidden=false;
+        done.scrollIntoView({behavior:'smooth',block:'center'});done.focus({preventScroll:true});
+        track('form_submit',{method:'formspree',page:page});})
+      .catch(function(){err.hidden=false;track('form_error',{page:page});})
+      .then(function(){btn.disabled=false;btn.textContent=btn.dataset.label;});
+  });
+  var again=document.querySelector('.form-done .again');
+  if(again){again.addEventListener('click',function(){
+    var done=again.closest('.form-done');done.hidden=true;f.hidden=false;
+    f.scrollIntoView({behavior:'smooth',block:'start'});var first=f.querySelector('input:not([type=hidden]):not([name=_gotcha])');if(first)first.focus({preventScroll:true});
+  });}}
 });
 
 // Smooth wheel scrolling: the wheel sets a target position and the page eases toward it every frame,
