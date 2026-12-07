@@ -85,7 +85,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
                 return super().do_GET()  # let base class redirect to trailing slash
             path = os.path.join(path, "index.html")
         elif not os.path.exists(path) and os.path.exists(path + ".html"):
-            path += ".html"  # GitHub Pages style /cm-1 -> cm-1.html
+            path += ".html"  # GitHub Pages style /radius-sphere -> radius-sphere.html
         if path.endswith(".html") and os.path.isfile(path):
             with open(path, "rb") as fh:
                 body = fh.read()
